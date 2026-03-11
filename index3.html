@@ -1,0 +1,295 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>SkyDream</title>
+ <link rel="stylesheet" href="CSS/style3.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link rel="shortcut icon" href="data:image/jpeg;base64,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" type="image/x-icon">
+  <link
+    href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap"
+    rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/boxicons/2.1.0/dist/boxicons.js" integrity="sha512-Dm5UxqUSgNd93XG7eseoOrScyM1BVs65GrwmavP0D0DujOA8mjiBfyj71wmI2VQZKnnZQsSWWsxDKNiQIqk8sQ==" crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+<body>
+  <!-- ========== HEADER ========== -->
+  <header class="header">
+    
+    <div class="container header-container">
+      <div class="logo">Sky<span>Dream</span></div>
+      <nav class="navbar" id="navbar">
+        <ul>
+          <li><a href="index.html" class="active">Home</a></li>
+          <li><a href="About.html">Our Projects</a></li>
+          <li><a href="index2.html">Features</a></li>
+          <li><a href="index3.html">Blog</a></li>
+          <li><a href="#">Contact Us</a></li>
+        </ul>
+      </nav>
+      <div class="menu-toggle" id="menu-toggle">☰</div>
+    </div>
+    
+  </header>
+
+  <!-- ========== HERO ========== -->
+  <section class="hero">
+    <div class="container hero-content">
+      <img
+        src="https://upload.wikimedia.org/wikipedia/commons/6/61/HTML5_logo_and_wordmark.svg "
+        class="hero-img"
+        alt="HTML5"
+      />
+      <img
+        src="https://upload.wikimedia.org/wikipedia/commons/d/d5/CSS3_logo_and_wordmark.svg"
+        class="hero-img"
+        alt="CSS3"
+      />
+      <h2>I’ve seen the <span>Future</span>. It’s my <span>Browser</span></h2>
+      <div class="caption-box">
+        <h4>Selerisque aliquet mi, non venenatis.</h4>
+        <p>Doloremque laudantium, totam rem aperiam, eaque further more its a good design andsjkdeiiedh dkje hass jjj ipsa quae ab illo inventore veritatis.</p>
+      </div>
+      
+    
+    <i class="fa-solid fa-angle-right" style="position: absolute; color: orangered;font-size: 30px;right: 0;font-weight: 800; padding-right: 30px;"></i>
+    <i class="fa-solid fa-angle-left" style="position: absolute; color: rgb(0, 0, 0);font-size: 30px;right: 20px;font-weight: 800; padding-right: 30px;"></i>
+        
+    </div>
+     
+      
+    </div>
+  </section>
+
+  <!-- ========== INTRO TEXT ========== -->
+  <section class="intro">
+    
+    <h3>Looking for a professional and unique responsive design?</h3>
+    <p>
+      The Sky Dream is a simple and clean responsive template suitable for companies wishing
+      to increase the profile of their web presence, it’s created by using the latest HTML5
+      and CSS3 techniques.
+    </p>
+  </section>
+
+  <!-- ========== FEATURES ========== -->
+   <div class="container">
+  <section class="features">
+    <div class="container feature-grid">
+      <div class="feature-box">
+        <i class="fa-solid fa-desktop" style="font-size: 30px;"></i>
+        <h4>Creative & Clean Design</h4>
+        <p>Readable content of a page when looking at its layout.</p>
+        <a href="#" class="btn">Read More</a>
+      </div>
+      <div class="feature-box">
+        <i class="fa-solid fa-tablet-screen-button" style="font-size: 30px;"></i>
+        <h4>Unique Responsive Template</h4>
+        <p>Readable content of a page when looking at its layout.</p>
+        <a href="#" class="btn">Read More</a>
+      </div>
+      <div class="feature-box">
+        <i class="fa-solid fa-earth-americas" style="font-size: 30px;"></i>
+        <h4>Excellent Customer Support</h4>
+        <p>Readable content of a page when looking at its layout.</p>
+        
+        <a href="#" class="btn">Read More</a>
+      </div>
+    </div>
+    </div>
+  </section>
+
+  <!-- ========== PROJECTS ========== -->
+  <section class="projects">
+    <div class="container">
+      <h3>Latest Projects</h3>
+      <div class="project-grid">
+        <div class="project-card">
+          <img src="images/1.jpg" alt="Project 1" />
+          <h5>Project Name 1</h5>
+          <p>Web Design</p>
+        </div>
+        <div class="project-card">
+          <img src="images/2.jpg" alt="Project 2" />
+          <h5>Project Name 2</h5>
+          <p>Web Design</p>
+        </div>
+        <div class="project-card">
+          <img src="images/3.jpg" alt="Project 3" />
+          <h5>Project Name 3</h5>
+          <p>Web Design</p>
+        </div>
+        <div class="project-card">
+          <img src="images/4.jpg" alt="Project 4" />
+          <h5>Project Name 4</h5>
+          <p>Web Design</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== QUOTE SECTION ========== -->
+  <div class="container">
+  <section class="quote">
+    
+      <div class="text-content">
+         <p>
+        SkyDream is an incredibly responsive HTML5 template, with a creative and clean design.</p>
+        <p style="color: darkgrey;font-size: 15px;">perfossional template suitable for bussiness portfilio and latest template building technique</p>
+        </div>
+        <div class="text-btn">
+        <a href="#" class="btn">Get a Free Quote Now</a>
+      </div>
+      
+     
+      
+  
+  
+</div>
+  <!-- ========== BLOG & TESTIMONIALS ========== -->
+ <div class="container">
+     <h3 class="color">Latest Form The Blog</h3>
+    <div class="main-box">
+        <div class="left-side">
+           
+        <div class="box1x">
+            <div  style="position: relative;">
+                <img src="images/101.jpg" alt="" height="120px" width="100%">
+            <i class="fa-solid fa-chevron-left" id="left"></i>
+            <i class="fa-solid fa-chevron-right" id="right"></i>
+            </div>
+            <h4 class="blog-heading">Participactives udomasis</h4>
+            <p class="blog-date">november,2025 comments</p>
+            <p class="blog-text">Participactives and  for making blogs and website content. advance tecniques of html and css and java</p>
+        </div>
+         <div class="box2x">
+            <img src="images/102.jpg" alt="" height="120px" width="100%">
+            <h4 class="blog-heading">Participactives udomasis</h4>
+            <p class="blog-date">november,2025 comments</p>
+            <p class="blog-text">Participactives and  for making blogs and website content. the advance tecniques of html and and java</p>
+         </div>
+          <div class="box3x">
+            <img src="images/103.jpg" alt="" height="120px" width="100%">
+            <h4 class="blog-heading">Participactives udomasis</h4>
+            <p class="blog-date">november,2025 comments</p>
+            <p class="blog-text">Participactives and  for making blogs and website content. the advance tecniques of html and  and java</p>
+          </div>
+          </div>
+          <div class="right-side">
+            <h3 class="t">Testimonials</h3>
+            <p>Skydream Digital Innovations has been a game-changer for our business. Their IT solutions and ISO certification services streamlined our operations flawlessly.” — Gurpreet Singh, Founder of Tech Company. 
+Sky Dream Digital
+
+“Their firewall solutions have enhanced our network security significantly</p>
+
+          </div>
+          
+
+    </div>
+ </div>
+  <!-- ========== CLIENTS ========== -->
+   <div class="container">
+    <div class="client">
+        <h3 class="color">Our client</h3>
+    </div>
+    <div class="client-box">
+        <div class="box1c">
+            <img src="images/14.jpg" alt="" height="50px" width="100px">
+        
+        
+        </div>
+        <div class="box2c">
+            <img src="images/12.jpg" alt="" height="50px" width="100px">
+        </div>
+        <div class="box3c">
+            <img src="images/13.jpg" alt="" height="50px" width="100px">
+        </div>
+        <div class="box4c">
+            <img src="images/14.jpg" alt="" height="50px" width="100px">
+        </div>
+        <div class="box5c">
+            <img src="images/12.jpg" alt="" height="50px" width="100px">
+        </div>
+    </div>
+  </div>
+
+  <!-- ========== FOOTER ========== -->
+   <footer class="footer">
+    <div class="container footer-grid">
+      <div class="footer-col">
+        <h4>About Us</h4>
+        <p>
+          Consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.
+        </p>
+        <p><strong>Address:</strong> Street 1565, Paris 145, France</p>
+        <div class="facebook">
+        <i class="fa-brands fa-square-twitter" id="icon"></i>
+        <i class="fa-brands fa-square-facebook" id="icon"></i>
+        <i class="fa-brands fa-pinterest-p" id="icon"></i>
+        <i class="fa-brands fa-square-linkedin" id="icon"></i>
+        <i class="fa-brands fa-pinterest" id="icon"></i>
+        </div>
+      </div>
+      <div class="footer-col">
+        <h4>Recent Posts</h4>
+        <ul>
+          <li><a href="#">Perspiciatis unde omnis iste natus.</a></li>
+          <li><a href="#">Sit voluptatem accusantium dolore.</a></li>
+          <li><a href="#">Laudantium, totam rem aperiam.</a></li>
+          <li><a href="#">Quaizi arvhio beta vacta decta.</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Latest Tweets</h4>
+        <p class="fp">checkout this great#<span>themeforest</span> Beautymind responsive and clean wordpress</span></p>
+          <p class="hour">about 12 hours ago</p>
+          <p class="fp">checkout this great#<span>themeforest </span>Beautymind responsive and clean wordpress</span></p>
+          <p class="hour">about 12 hours ago</p>
+        
+        
+      </div>
+      <div class="footer-col">
+        <h4>Flickr Stream</h4>
+       <div class="strem-box">
+                <div class="box1-f">
+                    <img src="images/52.jpg" alt="" height="60px" width="100%">
+                </div>
+                <div class="box2-f">
+                    <img src="images/56.jpg" alt="" height="100%" width="100%">
+                </div>
+                <div class="box3-f">
+                    <img src="images/55.jpg" alt="" height="60px" width="100%">
+                </div>
+                <div class="box4-f">
+                    <img src="images/54.jpg" alt="" height="60px" width="100%">
+                    
+                </div>
+                <div class="box5-f"><img src="images/55.jpg" alt="" height="60px" width="100%"></div>
+                <div class="box6-f"><img src="images/54.jpg" alt="" height="60px" width="100%"></div>
+                <div class="box7-f"><img src="images/55.jpg" alt="" height="60px" width="100%"></div>
+                <div class="box8-f"><img src="images/56.jpg" alt="" height="60px" width="100%"></div>
+            </div>
+        </div>
+
+    </footer>
+   </div>
+
+   
+
+  </footer>
+   <div class="footer-page">
+  <p class="copyright">Copyright © 2025 WebVision. All rights reserved.</p>
+
+  <ul class="footer-links">
+    <li><a href="#">Sitemap</a></li>
+    <li><a href="#">Terms of Use</a></li>
+    <li><a href="#">Privacy Policy</a></li>
+  </ul>
+</div>
+  
+
+  
+  
+</body>
+</html>

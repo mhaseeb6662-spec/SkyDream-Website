@@ -1,0 +1,361 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Skydream</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;700&display=swap" rel="stylesheet">
+    <link rel="shortcut icon" href="data:image/jpeg;base64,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" type="image/x-icon">
+
+    <link rel="stylesheet" href="CSS/style1.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+        integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+</head>
+
+<body>
+    <header>
+        <div class="navbar">
+            <div class="logo-box">
+                <i class="fa-solid fa-dove" id="bird"></i>
+                <a href="#" class="logo">SkyDream</a>
+                </div>
+
+            
+            <ul>
+            
+                <li  class="active"><a href="index.html"> HOME
+                    <p>start here</p>
+                    </a>
+                </li>
+                
+                <li><a href="About.html">
+                    OUR PROJECTS
+                    <p>result of our work</p>
+                </a>
+                </li>
+                <li><a href="index2.html">FEATURE
+                    <p>all different pages</p>
+                    </a>
+                </li>
+                
+                <li> <a href="#">BLOG
+                    <p>what we think</p>
+                    </a>
+                </li>
+                
+                <li> <a href="">CONTACT US
+                    <p>write message</p>
+                    </a>
+                </li>
+                
+               
+            </ul>
+            <i class="fa-solid fa-bars" id="hem"></i>
+            </div>
+            <!-- <i class="fa-solid fa-bars" id="hem"></i> -->
+        </div>
+        <div class="about-col">
+        <div class="container">
+        <div class="about-section">
+            <a href="#">About Us</a>
+            <ul class="breadcrumb">
+    <li><i class="fa-solid fa-square-plus" id="plus"></i> Home</li>
+    <li>Portfolio</li>
+    <li>About Us</li>
+</ul>
+
+        </div>
+        </div>
+        </div>
+
+    </header>
+
+
+    <!-- banner section -->
+    <div class="container">
+        <div class="main-box">
+           <div class="left-side-content">
+
+    <h4>Welcome to SkyDream</h4>
+
+    <!-- Paragraph 1 -->
+    <p class="black">
+        Sed ut perspiciatis unde omnis iste natus error sit voluptatem accusantium doloremque
+        laudantium, totam rem aperiam, eaque ipsa quae ab illo inventore veritatis et quasi
+        architecto beatae vitae.
+    </p>
+    
+
+    <!-- Paragraph 2 -->
+    
+    <!-- IMAGE + BULLETS SECTION -->
+    <div class="image-bullets">
+        <img src="images/45.jpg" alt="About Image">
+        <div>
+            <p class="darkgray">
+        Sed ut perspiciatis unde omnis iste natus error sit em accusantium 
+       laudantium,totam rem aperiam, eaque ipsa quae ab illo inventore veritatis et quasi
+        architecto beatae vitae dicta sunt explicabo. Nemo enim ipsam voluptatem quia voluptas.
+    </p>
+        <ul class="darkgray">
+            <li class="darkgray">Perspiciatis unde omnis iste natus error sit.</li>
+            <li class="darkgray">Voluptatem accusantium doloremque laudantium.</li>
+            <li class="darkgray">Totam rem aperiam, eaque ipsa quae.</li>
+        </ul>
+        </div>
+    </div>
+
+    <!-- Final Paragraph -->
+    <p class="darkgray">
+        Vero eos qui ratione voluptatem sequi nesciunt. Neque porro quisquam est, qui dolorem
+        ipsum quia dolor sit amet consectetur adipisci velit, sed quia non numquam eius modi
+        tempora incidunt ut labore et dolore magnam aliquam quaerat voluptatem.
+    </p>
+
+    <p class="darkgray">
+        Et enim ad minima veniam, quis nostrum exercitationem ullam corporis suscipit laboriosam,
+        nisi ut aliquid ex ea commodi consequatur? Quis autem vel eum iure reprehenderit. Nemo enim
+        ipsam voluptatem quia voluptas sit aspernatur aut odit aut fugit.
+    </p>
+
+</div>
+
+            <div class="right-side-content">
+                <h4>Our Skills</h4>
+                <p>Vero eos qui ratione voluptatem sequi nesciunt, neque porro quisquam est qui dolorem ipsum quia dolor
+                    sit amet, consectetur adipisci velit.</p>
+                    <div class="skill-box">
+        <span class="skill-title">Web Design</span>
+        <span class="skill-percent">70%</span>
+        <div class="skill-bar">
+            <div class="skill-level" style="width:70%"></div>
+        </div>
+    </div>
+
+    <div class="skill-box">
+        <span class="skill-title">WordPress</span>
+        <span class="skill-percent">100%</span>
+        <div class="skill-bar">
+            <div class="skill-level" style="width:100%"></div>
+        </div>
+    </div>
+
+    <div class="skill-box">
+        <span class="skill-title">Programming</span>
+        <span class="skill-percent">85%</span>
+        <div class="skill-bar">
+            <div class="skill-level" style="width:85%"></div>
+        </div>
+    </div>
+
+    <div class="skill-box">
+        <span class="skill-title">Branding</span>
+        <span class="skill-percent">31%</span>
+        <div class="skill-bar">
+            <div class="skill-level" style="width:31%"></div>
+        </div>
+    </div>
+
+    <div class="skill-box">
+        <span class="skill-title">Logo Design</span>
+        <span class="skill-percent">55%</span>
+        <div class="skill-bar">
+            <div class="skill-level" style="width:55%"></div>
+        </div>
+    </div>            </div>
+            </div>
+        </div>
+
+    </div>
+    <div class="container">
+        <div class="stage-heading">
+            <h3>Stages of Our Work</h3>
+
+        </div>
+        
+        
+
+        <div class="stages">
+            
+            <div class="planning">
+                <h4><span>STAGE 1</span>Planning</h4>
+                <p class="darkgray">Architecto beatae vitae dicta sunt explicabo. Nemo enim ipsam  and voluptatem voluptas sit aspernatur aut odit aut fugit, sed quia consequuntur.</p>
+            </div>
+            <div class="design">
+                <h4><span>STAGE 2</span>Design</h4>
+                <p class="darkgray">Beatae vitae dicta sunt explicabo. Nemo enim ipsam voluptatem is quia voluptas sit aspernatur aut odit aut fugit, sed quia consequuntur.</p>
+            </div>
+            <div class="development">
+                <h4><span>STAGE 3</span>Development</h4>
+                <p class="darkgray">Beatae vitae dicta sunt explicabo. Nemo enim ipsam voluptatem is  quia voluptas sit aspernatur aut odit aut fugit, sed quia consequuntur.</p>
+            </div>
+            <div class="testing">
+                <h4><span>STAGE 4</span>Testing & Support</h4>
+                <p class="darkgray">Beatae vitae dicta sunt explicabo. Nemo enim ipsam voluptatem quia voluptas sit aspernatur aut odit aut fugit, sed quia consequuntur.</p>
+            </div>
+        </div>
+    </div>
+ <div class="container">
+       <div class="blog-card">
+       <h3 class="color">Our team </h3>
+       <div class="blog-grid-container">
+        <div class="blog1">
+            <img src="images/31.jpg" alt="" height="140px" width="100%">
+            <h4 class="project">Sara Patrick</h4>
+            <p class="web">Web Design</p>
+            <p class="darkgray">Voluptatem accusantium doloremque laudantium, totam .</p>
+            <div class="icon">
+            <i class="fa-solid fa-envelope"></i>
+            <i class="fa-solid fa-s"></i>
+            <i class="fa-solid fa-circle-user"></i>
+            <i class="fa-solid fa-earth-americas"></i>
+            <i class="fa-regular fa-message"></i>
+            </div>
+       
+        </div>
+        <div class="blog2">
+            <img src="images/33.jpg" alt="" height="140px" width="100%">
+            <h4 class="project">John Doe</h4>
+            <p class="web">Web Design</p>
+            <p class="darkgray">Voluptatem accusantium doloremque laudantium, totam .</p>
+            <div class="icon">
+            <i class="fa-solid fa-envelope"></i>
+            <i class="fa-solid fa-s"></i>
+            <i class="fa-solid fa-circle-user"></i>
+            <i class="fa-solid fa-earth-americas"></i>
+            <i class="fa-regular fa-message"></i>
+            </div>
+        </div>
+        <div class="blog3">
+            <img src="images/33.jpg" alt="" height="140px" width="100%">
+            <h4 class="project">Stiven Dorf</h4>
+            <p class="web">Web Design</p>
+            <p class="darkgray">Voluptatem accusantium doloremque laudantium, totam .</p>
+            <div class="icon">
+            <i class="fa-solid fa-envelope"></i>
+            <i class="fa-solid fa-s"></i>
+            <i class="fa-solid fa-circle-user"></i>
+            <i class="fa-solid fa-earth-americas"></i>
+            <i class="fa-regular fa-message"></i>
+            </div>
+        </div>
+        <div class="blog4">
+            <img src="images/31.jpg" alt="" height="140px" width="100%">
+            <h4 class="project">Albert Dowson</h4>
+            <p class="web">Web Design</p>
+            <p class="darkgray">Voluptatem accusantium doloremque laudantium, totam.</p>
+            <div class="icon">
+            <i class="fa-solid fa-envelope"></i>
+            <i class="fa-solid fa-s"></i>
+            <i class="fa-solid fa-circle-user"></i>
+            <i class="fa-solid fa-earth-americas"></i>
+            <i class="fa-regular fa-message"></i>
+            </div>
+        </div>
+       </div>
+       </div>
+</div>
+ <div class="container">
+    <div class="client">
+        <h3 class="color">Our client</h3>
+    </div>
+    <div class="client-box">
+        <div class="box1c">
+            <img src="images/14.jpg" alt="" height="50px" width="100px">
+        
+        
+        </div>
+        <div class="box2c">
+            <img src="images/12.jpg" alt="" height="50px" width="100px">
+        </div>
+        <div class="box3c">
+            <img src="images/13.jpg" alt="" height="50px" width="100px">
+        </div>
+        <div class="box4c">
+            <img src="images/14.jpg" alt="" height="50px" width="100px">
+        </div>
+        <div class="box5c">
+            <img src="images/12.jpg" alt="" height="50px" width="100px">
+        </div>
+    </div>
+  </div>
+  <!--footer  -->
+ <footer class="footer">
+    <div class="container footer-grid">
+      <div class="footer-col">
+        <h4>About Us</h4>
+        <p>
+          Consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.
+        </p>
+        <p><strong>Address:</strong> Street 1565, Paris 145, France</p>
+        <div class="facebook">
+        <i class="fa-brands fa-square-twitter" id="icon"></i>
+        <i class="fa-brands fa-square-facebook" id="icon"></i>
+        <i class="fa-brands fa-pinterest-p" id="icon"></i>
+        <i class="fa-brands fa-square-linkedin" id="icon"></i>
+        <i class="fa-brands fa-pinterest" id="icon"></i>
+        </div>
+      </div>
+      <div class="footer-col">
+        <h4>Recent Posts</h4>
+        <ul>
+          <li><a href="#">Perspiciatis unde omnis iste natus.</a></li>
+          <li><a href="#">Sit voluptatem accusantium dolore.</a></li>
+          <li><a href="#">Laudantium, totam rem aperiam.</a></li>
+          <li><a href="#">Quaizi arvhio beta vacta decta.</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Latest Tweets</h4>
+        <p class="fp">checkout this great#<span>themeforest</span> Beautymind responsive and clean wordpress</span></p>
+          <p class="hour">about 12 hours ago</p>
+          <p class="fp">checkout this great#<span>themeforest </span>Beautymind responsive and clean wordpress</span></p>
+          <p class="hour">about 12 hours ago</p>
+        
+        
+      </div>
+      <div class="footer-col">
+        <h4>Flickr Stream</h4>
+       <div class="strem-box">
+                <div class="box1-f">
+                    <img src="images/31.jpg" alt="" height="60px" width="100%">
+                </div>
+                <div class="box2-f">
+                    <img src="images/32.jpg" alt="" height="100%" width="100%">
+                </div>
+                <div class="box3-f">
+                    <img src="images/33.jpg" alt="" height="60px" width="100%">
+                </div>
+                <div class="box4-f">
+                    <img src="images/34.jpg" alt="" height="60px" width="100%">
+                    
+                </div>
+                <div class="box5-f"><img src="images/35.jpg" alt="" height="60px" width="100%"></div>
+                <div class="box6-f"><img src="images/36.jpg" alt="" height="60px" width="100%"></div>
+                <div class="box7-f"><img src="images/37.jpg" alt="" height="60px" width="100%"></div>
+                <div class="box8-f"><img src="images/38.jpg" alt="" height="60px" width="100%"></div>
+            </div>
+        </div>
+
+    </footer>
+   </div>
+
+   
+
+  </footer>
+   <div class="footer-page">
+  <p class="copyright">Copyright © 2025 WebVision. All rights reserved.</p>
+
+  <ul class="footer-links">
+    <li><a href="#">Sitemap</a></li>
+    <li><a href="#">Terms of Use</a></li>
+    <li><a href="#">Privacy Policy</a></li>
+  </ul>
+</div>
+</body>
+
+</html>

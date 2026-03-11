@@ -1,0 +1,576 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sky Dream</title>
+    <link rel="stylesheet" href="CSS/style2.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+</head><link rel="shortcut icon" href="data:image/jpeg;base64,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" type="image/x-icon">
+<body>
+    <header>
+        <div class="navbar">
+            <div class="logo-box">
+                <i class="fa-solid fa-dove" id="bird"></i>
+                <a href="#" class="logo">SkyDream</a>
+                </div>
+
+            
+            <ul>
+            
+                <li  class="active"><a href="index.html"> HOME
+                    <p>start here</p>
+                    </a>
+                </li>
+                
+                <li><a href="About.html">
+                    OUR PROJECTS
+                    <p>result of our work</p>
+                </a>
+                </li>
+                <li><a href="index2.html">FEATURE
+                    <p>all different pages</p>
+                    </a>
+                </li>
+                
+                <li> <a href="index3.html">BLOG
+                    <p>what we think</p>
+                    </a>
+                </li>
+                
+                <li> <a href="">CONTACT US
+                    <p>write message</p>
+                    </a>
+                </li>
+                
+               
+            </ul>
+            <i class="fa-solid fa-bars" id="hem"></i>
+            </div>
+            <!-- <i class="fa-solid fa-bars" id="hem"></i> -->
+        </div>
+        <div class="about-col">
+        <div class="container">
+        <div class="about-section">
+            <a href="#">Blog Post Style 3</a>
+            <ul class="breadcrumb">
+    <li><i class="fa-solid fa-square-plus" id="plus"></i> Home</li>
+    <li>Portfolio</li>
+    <li>About Us</li>
+</ul>
+
+        </div>
+        </div>
+        </div>
+
+    </header>
+    <div class="main-box">
+        <div class="content">
+            <div class="container-content">
+                <div class="img-box">
+                    <img src="images/51.jpg" alt="" height="300px" width="100%">
+                    <div class="little-box">
+                        <p>SEP 10 <span>2012</span></p>
+                    </div>
+                       <div class="second-box">
+        <p><span>2 </span>com</p>
+    </div>
+
+                </div>
+              
+            </div>
+
+            <div class="container-content">
+            <div class="img-bottom-text">
+                <h3>Prespactives udmates isite nutus error.</h3>
+                <div class="main-text">
+                <ul>
+                    <li>by:   <span>josan Dowson </span> |</li>
+                    <li>in: <span>photography </span>|</li>
+                    <li>tags: <span>photo,Ilustration</span></li>
+                    
+                </ul>
+                <div class="comments">
+                   <p>4 <span>comments</span></p>
+                </div>
+                </div>
+
+
+            </div>
+            <!-- banner paragraphs -->
+             <div class="banner-paragraph">
+                <p class="p-top">Sed ut perspiciatis unde omnis iste natus error sit voluptatem accusantium doloremque laudantium, totam rem aperiam, eaque ipsa quae ab illo inventore veritatis et quasi architecto beatae vitae dicta sunt explicabo. Nemo enim ipsam voluptatem quia voluptas sit aspernatur aut odit aut fugit, sed quia consequuntur magni dolores eos qui ratione voluptatem sequi nesciunt. Neque porro quisquam est, qui dolorem ipsum quia dolor sit amet, consectetur, adipisci velit, sed quia non numquam eius modi tempora incidunt ut labore et dolore magnam aliquam quaerat voluptatem.</p>
+                <p class="p-middle">Perspicitatis unde omnis iste natus error sit voluptatem accusantium doloremque laudantium, totam rem aperiam, eaque ipsa quae ab illo inventore veritatis et quasi</p>
+                <p class="left-p">Vero eos qui ratione voluptatem sequi nesciunt. Neque porro quisquam est, qui dolorem ipsum quia dolor sit amet, consectetur, adipisci velit, sed quia non numquam eius modi tempora incidunt ut labore et dolore magnam aliquam quaerat voluptatem.</p>
+                <p class="left-b-p">Sky Dream is a concept that blends imagination with endless possibility, capturing the feeling of looking toward the horizon and believing that something greater is waiting beyond it. It symbolizes ambition, clarity, and hope—an inner drive to rise above limitations and design a future shaped by purpose. Whether applied to technology, creativity, or personal growth, the Sky Dream mindset encourages individuals to think boldly, act with intention, and pursue ideas that uplift themselves</p>
+                <div class="img-paragraph">
+                    <div class="img">
+                <img src="images/51.jpg" alt="" height="150px" width="230px">
+                </div>
+                <div class="img-text">
+                <p class="top-ul">Sky Dream is a concept that blends imagination with endless possibility, capturing the feeling of looking toward end.</p>
+                
+                    <ul class="icon-list">
+    <li><i class="fa-solid fa-arrow-right"></i> Prespactives nutus omnis site error site</li>
+    <li><i class="fa-solid fa-arrow-right"></i> valupern nutus omnis site error site</li>
+</ul>
+
+            
+                    
+                
+
+
+                <p class="bottom-ul">Sky Dream is a concept that blends imagination with endless possibility, capturing the feeling of looking .</p>
+                </div>
+                </div>
+                <p class="final-bottom">Sky Dream is a concept that blends imagination with endless possibility, capturing the feeling of looking toward the horizon and believing that something greater is waiting beyond it. It symbolizes ambition, clarity, and hope—an inner drive to rise above limitations and design a future shaped by purpose. Whether applied </p>
+                <div class="share-post">
+                    <div class="text-share">
+                        <h3>SHARE THIS POST:</h3>
+                    </div>
+                    <div class="icon-share">
+                        <i class="fa-solid fa-wifi" id="wifi-s"></i>
+                        <i class="fa-brands fa-facebook-f" id="fb-s"></i>
+                        <i class="fa-brands fa-twitter" id="t-s"></i>
+                        <i class="fa-brands fa-pinterest-p" id="p-s"></i>
+                        <i class="fa-brands fa-vine" id="v-s"></i>
+
+                    </div>
+                </div>
+                <!-- auther secction -->
+                 <div class="auther-section">
+                    <h3>About the Auther</h3>
+                    <div class="main-auther">
+                    <div class="img">
+                        <img src="images/a3.jpg" alt="" height="80px" width="80px">
+                    </div>
+                 
+                 <div class="auther-text">
+                    <h4>THIS POST WAS WRITTEN BY THE <Span>SARA BROWN</Span></h4>
+                    <p class="auther-paragraph">ndless possibility, capturing the feeling of looking toward the horizon and believing that something greater is waiting beyond it. It symbolizes ambition, clarity, and hope—an inner drive to rise above limitations and design a future shaped by purpose. </p>
+
+                 </div>
+                 
+        </div>
+
+             </div>
+             </div>
+             <!-- comments section -->
+              <div class="comments-section">
+                <h3>Comments</h3>
+                <div class="mian-comments">
+                <div class="img-comments">
+                    <img src="images/a1.jpg" alt="" height="40px" width="40px">
+                </div>
+                <div class="text-comments">
+                    <h5>Admin</h5>
+                    <p class="comments-date">September 120,2012 at 2:34pm - <span>Reply</span></p>
+                    <p class="comments-paragraph">The sky felt endless, like a soft blue ocean stretching beyond every thought. As the clouds drifted slowly, they shaped themselves into castles, wings, and quiet memories she couldn’t quite name. In that moment, the world below didn’t matter — only the calm breath of the wind and the feeling that anything was possible above the horizon.</p>
+                </div>
+                </div>
+              </div>
+              <!-- Anna wlisaon section -->
+               <div class="Anna-wailson-section">
+                <div class="main-anna">
+                <div class="img-anna">
+                <img src="images/a5.jpg" alt="" height="40px" width="40px">
+                </div>
+                <div class="anna-text">
+                    <h5>Anna Wailson</h5>
+                    <p class="comments-date">September 120,2012 at 2:34pm - <span>Reply</span></p>
+                     <p class="comments-paragraph">The sky felt endless, like a soft blue ocean stretching beyond every thought. As the clouds drifted slowly, they shaped themselves into castles, wings, and quiet memories she couldn’t quite name. In that moment, the world below didn’t matter — only the calm breath of the wind and the feeling that anything was possible above the horizon.</p>
+                    
+                </div>
+
+
+                </div>
+
+
+               </div>
+               <!-- Roger dowson section -->
+                <div class="Roger-dowson-section">
+                <div class="main-anna">
+                <div class="img-anna">
+                <img src="images/a3.jpg" alt="" height="40px" width="40px">
+                </div>
+                <div class="anna-text">
+                    <h5>Roger dowson </h5>
+                    <p class="comments-date">September 120,2012 at 2:34pm - <span>Reply</span></p>
+                     <p class="comments-paragraph">The sky felt endless, like a soft blue ocean stretching beyond every thought. As the clouds drifted slowly, they shaped themselves into castles, wings, and quiet memories she couldn’t quite name. In that moment, the world below didn’t matter — only the calm breath of the wind and the feeling that anything was possible above the horizon.</p>
+                    
+                </div>
+
+
+                </div>
+
+
+               </div>
+               <!-- Adam Smith section -->
+                <div class="adam-wailson-section">
+                <div class="main-anna">
+                <div class="img-anna">
+                <img src="images/a2.jpg" alt="" height="40px" width="40px">
+                </div>
+                <div class="anna-text">
+                    <h5>Adam Smith</h5>
+                    <p class="comments-date">September 120,2012 at 2:34pm - <span>Reply</span></p>
+                     <p class="comments-paragraph">The sky felt endless, like a soft blue ocean stretching beyond every thought. As the clouds drifted slowly, they shaped themselves into castles, wings, and quiet memories she couldn’t quite name. In that moment, the world below didn’t matter — only the calm breath of the wind and the feeling that anything was possible above the horizon.</p>
+                    
+                </div>
+
+
+                </div>
+
+
+               </div>
+               <!-- leave a comment form -->
+                <!-- Leave Comment Form -->
+                 <div class="main-leave">
+    <h3>Leave Comment</h3>
+    <div class="leave-comment">
+
+        <form action="#" method="post" class="comment-form">
+
+            <div class="form-row">
+                <div class="input-group">
+                    <label for="name">Your name <i>(required)</i></label>
+                    <input type="text" id="name" name="name" required>
+                </div>
+                
+                <div class="input-group">
+                    <label for="email">E-mail <i>(required)</i></label>
+                    <input type="email" id="email" name="email" required>
+                </div>
+                
+                <div class="input-group">
+                    <label for="website">Website</label>
+                    <input type="text" id="website" name="website">
+                </div>
+            </div>
+
+            <div class="form-row">
+                <div class="input-group full-width">
+                    <label for="message">Message <i>(required)</i></label>
+                    <textarea id="message" name="message" required></textarea>
+                </div>
+            </div>
+
+            <button type="submit" class="submit-btn">ADD COMMENT</button>
+        </form>
+    </div>
+</div>
+
+<style>
+    /* Added minimal CSS to ensure the labels sit above the inputs 
+       and the first row inputs stay side-by-side */
+    
+    .form-row {
+        display: flex;
+        gap: 20px;
+        margin-bottom: 20px;
+    }
+
+    .input-group {
+        display: flex;
+        flex-direction: column;
+        flex: 1; /* This ensures name, email, and website share equal width */
+    }
+
+    .input-group.full-width {
+        width: 100%;
+    }
+
+    label {
+        margin-bottom: 5px;
+        font-weight: bold;
+        font-size: 14px;
+        color: rgba(0, 0, 0, 0.55);
+    }
+
+    input, textarea {
+        padding: 10px;
+        border: 1px solid #ccc;
+    }
+    label i{
+        color: darkgrey;
+        font-size: 12px;
+        font-weight: 100;
+        font-style: normal;
+    }
+</style>
+
+
+             
+
+
+        </div>
+        </div>
+        
+        
+        
+        <div class="sidebar">
+
+    <!-- Social Icons Box -->
+     <div class="sidebar-container">
+    <div class=" social-box">
+        <div class="social-item">
+            <div class="twiter">
+            <i class="fa-brands fa-twitter" id="t-w"></i>
+            </div>
+            <div>
+                <p style="font-weight: bold;">781</p>
+                <span>Followers</span>
+            </div>
+        </div>
+
+        <div class="social-item">
+            <div class="wifi">
+            <i class="fa-solid fa-wifi" id="wifi"></i>
+            </div>
+            <div>
+                <p style="font-weight: bold;">11,234</p>
+                <span>Subscribers</span>
+            </div>
+        </div>
+    </div>
+    </div>
+
+    <!-- Search Box -->
+     <div class="sidebar-container">
+    <div class="side-box search-box">
+         <div class="search">
+            <div class="input-wrapper">
+                <input type="text" placeholder="Search">
+                <i class="fa-solid fa-magnifying-glass" id="search"></i>
+            </div>
+        </div>
+    </div>
+    </div>
+
+    <!-- Categories -->
+     <div class="sidebar-container">
+        <div class="cata">
+    <div class="side-box">
+        <h3>Categories</h3>
+        <ul class="categories">
+            <li>Web Design (5)</li>
+            <li>Photography (2)</li>
+            <li>Photo (1)</li>
+            <li>Branding Design (3)</li>
+        </ul>
+    </div>
+    </div>
+    </div>
+
+    <!-- Popular Posts -->
+     <div class="sidebar-container">
+    <div class="popular-posts">
+       <div class="heading">
+        <div class="popular">
+            <h4>popular</h4>
+        </div>
+        <div class="popular-and-icon">
+            <h4>recent</h4>
+            
+        
+    
+    <i class="fa-regular fa-message" id="heading-icon"></i>
+    </div>
+</div>
+
+
+        <div class="pop-item">
+            <img src="images/1w.jpg">
+            <div>
+                <p>Veritatis et quas beatae</p>
+                <span>July 31, 2012</span>
+            </div>
+        </div>
+
+        <div class="pop-item">
+            <img src="images/2w.jpg">
+            <div>
+                <p>Perspiciatis unde iste</p>
+                <span>July 29, 2012</span>
+            </div>
+        </div>
+
+        <div class="pop-item">
+            <img src="images/3w.jpg">
+            <div>
+                <p>Quasi architecto vitae dicta</p>
+                <span>July 12, 2012</span>
+            </div>
+        </div>
+
+    </div>
+    </div>
+    <div class="sidebar-container">
+        <div class="side-box">
+    <div class="twiter-wight">
+        <h4>Twitter Wight</h4>
+<p><i class="fa-brands fa-twitter" id="test"></i> Check out this great<span> #themeforst item</span> Beautymind.Responsive and clean wordpress</p>
+<p class="date">july 21,2012 2comments</p>
+<p><i class="fa-brands fa-twitter" id="test"></i> Check out this great<span> #themeforst item </span>Beautymind.Responsive and clean wordpress</p>
+<p class="date">july 21,2012 2comments</p>
+</div>
+       
+        
+
+    
+    </div>
+    </div>
+
+    <!-- Accordion -->
+     <div class="sidebar-container">
+    <div class="side-box">
+        <h3>Accordion Content</h3>
+        <ul class="accordion">
+
+    <!-- Heading with minus icon -->
+    <li class="icon-li">
+        <span class="circle-icon minus-icon">
+            <i class="fa-solid fa-minus"></i>
+        </span>
+        <h4>Perspiciatis unde omnis</h4>
+    </li>
+
+    <p class="acc-desc">
+        Lorem ipsum dolor sit amet consectetur t unde id sapiente! Sunt, explicabo. Eveniet rerum ad soluta, 
+        ducimus maiores aliquam dolore eum impedit expedita quaerat nostrum repellat reprehenderit!
+    </p>
+
+    <!-- List with plus icons -->
+    <li class="list-item">
+        <span class="circle-icon"><i class="fa-solid fa-plus"></i></span>
+        Perspiciatis unde omnis iste.
+    </li>
+
+    <li class="list-item">
+        <span class="circle-icon"><i class="fa-solid fa-plus"></i></span>
+        Beatae vitae dicta explicabo.
+    </li>
+
+    <li class="list-item">
+        <span class="circle-icon"><i class="fa-solid fa-plus"></i></span>
+        Perspiciatis unde omnis iste.
+    </li>
+
+    <li class="list-item">
+        <span class="circle-icon"><i class="fa-solid fa-plus"></i></span>
+        Perspiciatis unde omnis iste.
+    </li>
+
+</ul>
+
+    </div>
+    </div>
+
+    <!-- Recent Work -->
+    <div class="sidebar-container">
+        <h3>Recent Work</h3>
+        <div class="recent-work">
+        <img src="images/1w.jpg" width="50px" height="50px" >
+        <img src="images/2w.jpg"  width="50px" height="50px" >
+        <img src="images/3w.jpg" width="50px" height="50px" alt="">
+        <img src="images/4w.jpg" width="50px" height="50px" alt="">
+    </div>
+    </div>
+
+    <!-- Testimonials -->
+     <div class="sidebar-container">
+    <div class="side-box">
+        <h3>Testimonials</h3>
+        <p class="testimonial-text">
+            "SkyDream delivered an exceptional experience from start to gned for responsive, and visually stunning. Their attention to detail, clear communication, and ability to understand my requirements made the entire process smooth and stress-free. I am extremely satisfied with the final results and would highly recommend their services to anyone looking for quality web design".
+            
+        </p>
+        <span class="testimonial-author"><I>– JOHN DOE</I>, Project Manager</span>
+    </div>
+
+</div>
+
+</div>
+    </div>
+
+    <!-- footer -->
+      <!--footer  -->
+ <footer class="footer">
+    <div class="container footer-grid">
+      <div class="footer-col">
+        <h4>About Us</h4>
+        <p>
+          Consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.
+        </p>
+        <p><strong>Address:</strong> Street 1565, Paris 145, France</p>
+        <div class="facebook">
+        <i class="fa-brands fa-square-twitter" id="icon"></i>
+        <i class="fa-brands fa-square-facebook" id="icon"></i>
+        <i class="fa-brands fa-pinterest-p" id="icon"></i>
+        <i class="fa-brands fa-square-linkedin" id="icon"></i>
+        <i class="fa-brands fa-pinterest" id="icon"></i>
+        </div>
+      </div>
+      <div class="footer-col">
+        <h4>Recent Posts</h4>
+        <ul>
+          <li><a href="#">Perspiciatis unde omnis iste natus.</a></li>
+          <li><a href="#">Sit voluptatem accusantium dolore.</a></li>
+          <li><a href="#">Laudantium, totam rem aperiam.</a></li>
+          <li><a href="#">Quaizi arvhio beta vacta decta.</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Latest Tweets</h4>
+        <p class="fp">checkout this great#<span>themeforest</span> Beautymind responsive and clean wordpress</span></p>
+          <p class="hour">about 12 hours ago</p>
+          <p class="fp">checkout this great#<span>themeforest </span>Beautymind responsive and clean wordpress</span></p>
+          <p class="hour">about 12 hours ago</p>
+        
+        
+      </div>
+      <div class="footer-col">
+        <h4>Flickr Stream</h4>
+       <div class="strem-box">
+                <div class="box1-f">
+                    <img src="images/52.jpg" alt="" height="60px" width="100%">
+                </div>
+                <div class="box2-f">
+                    <img src="images/56.jpg" alt="" height="100%" width="100%">
+                </div>
+                <div class="box3-f">
+                    <img src="images/55.jpg" alt="" height="60px" width="100%">
+                </div>
+                <div class="box4-f">
+                    <img src="images/54.jpg" alt="" height="60px" width="100%">
+                    
+                </div>
+                <div class="box5-f"><img src="images/55.jpg" alt="" height="60px" width="100%"></div>
+                <div class="box6-f"><img src="images/54.jpg" alt="" height="60px" width="100%"></div>
+                <div class="box7-f"><img src="images/55.jpg" alt="" height="60px" width="100%"></div>
+                <div class="box8-f"><img src="images/56.jpg" alt="" height="60px" width="100%"></div>
+            </div>
+        </div>
+
+    </footer>
+   </div>
+
+   
+
+  </footer>
+   <div class="footer-page">
+  <p class="copyright">Copyright © 2025 WebVision. All rights reserved.</p>
+
+  <ul class="footer-links">
+    <li><a href="#">Sitemap</a></li>
+    <li><a href="#">Terms of Use</a></li>
+    <li><a href="#">Privacy Policy</a></li>
+  </ul>
+</div>
+   
+</body>
+</html>
